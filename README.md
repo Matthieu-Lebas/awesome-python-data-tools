@@ -11,3 +11,14 @@ Curated free, zero-dependency Python tools for data pros.
 
 ## Pro Tools
 [DataCrafted Store](https://payhip.com/DataCrafted) — 14 pro tools, instant download.
+
+---
+
+## 🛒 Also Available On
+
+| Store | Link |
+|:------|:-----|
+| 🟣 **Gumroad** | [lebasai.gumroad.com](https://lebasai.gumroad.com) |
+| 🔵 **Payhip** | [payhip.com/DataCrafted](https://payhip.com/DataCrafted) |
+| 🟡 **Lemon Squeezy** | [datacrafted.lemonsqueezy.com](https://datacrafted.lemonsqueezy.com) |
+| 🐙 **GitHub Showcase** | [datacrafted-tools](https://github.com/matthieulebasai-droid/datacrafted-tools) |
